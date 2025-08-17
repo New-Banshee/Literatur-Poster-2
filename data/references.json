@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "short": "Calvin JE et al. (1997) Critical care in the US.",
+    "full": "Calvin, J. E., Habet, K. & Parrillo, J. E. (1997). Critical care in the United States. Who are we and how did we get here? Critical Care Clinics, 13(2), 363–376.",
+    "url": "https://doi.org/10.1016/S0749-0704(05)70315-8"
+  },
+  {
+    "id": 2,
+    "short": "Gaisendrees C et al. (2023) Extracorporeal Cardiopulmonary Resuscitation.",
+    "full": "Gaisendrees, C., Pooth, J.-S., Luehr, M., Sabashnikov, A., Yannopoulos, D. & Wahlers, T. (2023). Extracorporeal Cardiopulmonary Resuscitation. Deutsches Ärzteblatt International, 120(42), 703–710.",
+    "url": "https://doi.org/10.3238/arztebl.m2023.0189"
+  },
+  {
+    "id": 3,
+    "short": "Herridge MS & Azoulay É (2023) Outcomes after Critical Illness.",
+    "full": "Herridge, M. S. & Azoulay, É. (2023). Outcomes after Critical Illness. The New England Journal of Medicine, 388(10), 913–924.",
+    "url": "https://doi.org/10.1056/NEJMra2104669"
+  },
+  {
+    "id": 4,
+    "short": "Cronberg T et al. (2020) Brain injury after cardiac arrest.",
+    "full": "Cronberg, T., Greer, D. M., Lilja, G., Moulaert, V., Swindell, P. & Rossetti, A. O. (2020). Brain injury after cardiac arrest: from prognostication of comatose patients to rehabilitation. The Lancet Neurology, 19(7), 611–622.",
+    "url": "https://doi.org/10.1016/S1474-4422(20)30117-4"
+  },
+  {
+    "id": 5,
+    "short": "Amacher SA et al. (2024) Post-intensive care syndrome after cardiac arrest.",
+    "full": "Amacher, S. A., Sahmer, C., Becker, C., Gross, S., Arpagaus, A., Urben, T., Tisljar, K., Emsden, C., Sutter, R., Marsch, S. & Hunziker, S. (2024). Post-intensive care syndrome and health-related quality of life in long-term survivors of cardiac arrest: a prospective cohort study. Scientific Reports, 14(1), 10533.",
+    "url": "https://doi.org/10.1038/s41598-024-61146-8"
+  },
+  {
+    "id": 6,
+    "short": "Witt H (2001) Forschungsstrategien qualitative/quantitative Forschung.",
+    "full": "Witt, H. (2001). Forschungsstrategien bei quantitativer und qualitativer Sozialforschung. Vorab-Onlinepublikation. Forum Qualitative Sozialforschung, 2(1).",
+    "url": "https://doi.org/10.17169/fqs-2.1.969"
+  },
+  {
+    "id": 7,
+    "short": "Glaser BG & Strauss AL (1967) The discovery of grounded theory.",
+    "full": "Glaser, B. G. & Strauss, A. L. (1967). The discovery of grounded theory: Strategies for qualitative research. Aldine.",
+    "url": ""
+  },
+  {
+    "id": 8,
+    "short": "Witzel A & Reiter H (2022) Das problemzentrierte Interview.",
+    "full": "Witzel, A. & Reiter, H. (2022). Das problemzentrierte Interview - eine praxisorientierte Einführung (1. Auflage). Grundlagentexte Methoden. Beltz Juventa.",
+    "url": ""
+  },
+  {
+    "id": 9,
+    "short": "Dresing T & Pehl T (2018) Praxisbuch Interview, Transkription & Analyse.",
+    "full": "Dresing, T. & Pehl, T. (Hrsg.). (2018). Praxisbuch Interview, Transkription & Analyse: Anleitungen und Regelsysteme für qualitativ Forschende (8. Auflage). Dr. Dresing und Pehl GmbH.",
+    "url": ""
+  },
+  {
+    "id": 10,
+    "short": "Braun V & Clarke V (2006) Using thematic analysis in psychology.",
+    "full": "Braun, V. & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77–101.",
+    "url": "https://doi.org/10.1191/1478088706qp063oa"
+  },
+  {
+    "id": 11,
+    "short": "Mayer H (2022) Pflegeforschung anwenden.",
+    "full": "Mayer, H. (2022). Pflegeforschung anwenden: Elemente und Basiswissen für Studium und Weiterbildung (6., überarbeitete Auflage). Facultas.",
+    "url": ""
+  },
+  {
+    "id": 12,
+    "short": "Tong A et al. (2007) COREQ checklist.",
+    "full": "Tong, A., Sainsbury, P. & Craig, J. (2007). Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups. International Journal for Quality in Health Care, 19(6), 349–357.",
+    "url": "https://doi.org/10.1093/intqhc/mzm042"
+  },
+  {
+    "id": 13,
+    "short": "Döring N (2023) Forschungsmethoden und Evaluation.",
+    "full": "Döring, N. (2023). Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften (6., vollständig überarbeitete, aktualisierte und erweiterte Auflage). Springer.",
+    "url": ""
+  },
+  {
+    "id": 14,
+    "short": "Needham DM et al. (2012) Improving long-term outcomes after ICU.",
+    "full": "Needham, D. M., Davidson, J., Cohen, H., Hopkins, R. O., Weinert, C., Wunsch, H., Zawistowski, C., Bemis-Dougherty, A., Berney, S. C., Bienvenu, O. J., Brady, S. L., Brodsky, M. B., Denehy, L., Elliott, D., Flatley, C., Harabin, A. L., Jones, C., Louis, D., Meltzer, W., Harvey, M. A. (2012). Improving long-term outcomes after discharge from intensive care unit: report from a stakeholders‘ conference. Critical Care Medicine, 40(2), 502–509.",
+    "url": "https://doi.org/10.1097/CCM.0b013e318232da75"
+  },
+  {
+    "id": 15,
+    "short": "Stadlbauer A et al. (2021) ECMO follow-up and QoL.",
+    "full": "Stadlbauer, A., Philipp, A., Blecha, S., Lubnow, M., Lunz, D., Li, J., Terrazas, A., Schmid, C., Lange, T. J. & Camboni, D. (2021). Long-term follow-up and quality of life in patients receiving extracorporeal membrane oxygenation for pulmonary embolism and cardiogenic shock. Annals of Intensive Care, 11(1), 181.",
+    "url": "https://doi.org/10.1186/s13613-021-00975-6"
+  },
+  {
+    "id": 16,
+    "short": "Jónasdóttir RJ et al. (2018) Nurse-led follow-up after ICU.",
+    "full": "Jónasdóttir, R. J., Jones, C., Sigurdsson, G. H. & Jónsdóttir, H. (2018). Structured nurse-led follow-up for patients after discharge from the intensive care unit: Prospective quasi-experimental study. Journal of Advanced Nursing, 74(3), 709–723.",
+    "url": "https://doi.org/10.1111/jan.13485"
+  },
+  {
+    "id": 17,
+    "short": "Kang J & Jeong YJ (2018) Post-ICU syndrome survivors.",
+    "full": "Kang, J. & Jeong, Y. J. (2018). Embracing the new vulnerable self: A grounded theory approach on critical care survivors‘ post-intensive care syndrome. Intensive & Critical Care Nursing, 49, 44–50.",
+    "url": "https://doi.org/10.1016/j.iccn.2018.08.004"
+  }
+]
